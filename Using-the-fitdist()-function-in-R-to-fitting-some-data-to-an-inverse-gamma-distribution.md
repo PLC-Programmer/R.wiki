@@ -10,6 +10,6 @@ see: https://github.com/PLC-Programmer/R/blob/master/inverse-gamma%20distributio
 Plot of the fitted example data:  
 (which are real life data: the annual volatilities of the 30 Dow Jones Industrial Average components from September 2018 to September 2019)
 
-![](https://i.imgur.com/UgDQo4V.png)
+![](https://i.imgur.com/cK7pSU1.png)
 
 end
