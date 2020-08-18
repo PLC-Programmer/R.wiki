@@ -5,7 +5,7 @@ Wikipedia: what is a LSTM? --> [Long short-term memory](https://en.wikipedia.org
 
 ### (A) what are the prerequisites?
 
-* the host CPU must support AVX2 instructions. So a very old CPU cannot run tensorflow
+* the host CPU must support AVX2 instructions. So, a very old CPU cannot run tensorflow
 
  
 ### (B) on some preconditions
