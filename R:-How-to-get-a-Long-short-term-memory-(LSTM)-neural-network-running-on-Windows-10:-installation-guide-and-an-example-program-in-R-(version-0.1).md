@@ -10,7 +10,7 @@ Wikipedia: what is a LSTM? --> [Long short-term memory](https://en.wikipedia.org
 
 * an existing python installation or environment respectively, no matter in what form, doesn't hurt. So leave it as it is and do not try to get it running from your R installation
 * the idea here is that the needed python environment will be installed (efficiently) while executing the R code (here R version 4.X.X)
-* so, execute the R code (from the "LSTM test.R" program) until you come to this line:
+* so, execute the R code (from the "**LSTM test.R**" program) until you come to this line:
 
 _model <- keras_model_sequential()_
 
