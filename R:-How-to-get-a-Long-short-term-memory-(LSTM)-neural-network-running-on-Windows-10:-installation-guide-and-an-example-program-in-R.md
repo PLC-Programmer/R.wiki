@@ -136,6 +136,12 @@ Now return to your R environment and run again above command and after that just
 
 _model <- keras_model_sequential()_
 
-=> it should all sail smoothly on.
+=> it should all sail smoothly on:
+
+![Hardcopy plot of a program run (#1)](https://user-images.githubusercontent.com/11808242/90571886-09523700-e1b3-11ea-929a-bf99b24609ad.png)
+
+![Hardcopy plot of a program run (#2)](https://user-images.githubusercontent.com/11808242/90571888-09eacd80-e1b3-11ea-92ae-64b0eb579e01.png)
+
+![Hardcopy plot of a program run (#3)](https://user-images.githubusercontent.com/11808242/90571890-0a836400-e1b3-11ea-9f92-cd654eb88cd9.png)
 
 __end
